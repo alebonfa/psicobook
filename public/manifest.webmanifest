@@ -1,0 +1,1 @@
+{ "name": "PsicoBook", "short_name": "PsicoBook", "start_url": "/agenda", "display": "standalone", "background_color": "#F5F3EE", "theme_color": "#3F6F60", "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" }] }
